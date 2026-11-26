@@ -75,6 +75,36 @@ const posters = [
     title: 'Greek God - Poesidon',
     subtitle: 'Adobe Photoshop · 2026',
     src: '/creatives/poster-12.png',
+  },
+    {
+    id: 13,
+    title: 'Women Portrait',
+    subtitle: 'Adobe Photoshop · 2026',
+    src: '/creatives/poster-13.png',
+  },
+    {
+    id: 14,
+    title: 'Sports Poster',
+    subtitle: 'Adobe Photoshop · 2026',
+    src: '/creatives/poster-14.png',
+  },
+    {
+    id: 15,
+    title: 'Divide Abstract',
+    subtitle: 'Adobe Photoshop · 2026',
+    src: '/creatives/poster-15.png',
+  },
+    {
+    id: 16,
+    title: 'Repeated Minimal Poster',
+    subtitle: 'Adobe Photoshop · 2026',
+    src: '/creatives/poster-16.png',
+  },
+    {
+    id: 17,
+    title: 'Greek God - Hades',
+    subtitle: 'Adobe Photoshop · 2026',
+    src: '/creatives/poster-17.png',
   }
 ]
 
