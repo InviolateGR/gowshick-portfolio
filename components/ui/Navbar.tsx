@@ -88,12 +88,12 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/Gowshick_Raja_Resume.pdf"
+            href="/gowshick_raja_cv.pdf"
             download
             className="btn-primary"
             style={{ padding: '8px 20px', fontSize: 11 }}
           >
-            Resume
+            My CV
           </a>
         </div>
 
